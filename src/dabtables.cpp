@@ -853,6 +853,8 @@ QString DabTables::getCountryName(uint32_t SId)
             return QString(QObject::tr("Haiti"));
         case 0xA4E:
             return QString(QObject::tr("Venezuela"));
+        case 0xA4F:
+            return QString(QObject::tr("Virgin Islands (British)"));
         case 0xA5B:
             return QString(QObject::tr("Mexico"));
         case 0xA5C:
@@ -861,7 +863,6 @@ QString DabTables::getCountryName(uint32_t SId)
         case 0xA5E:
         case 0xA5F:
             return QString(QObject::tr("Mexico"));
-        // case 0xA5F: return QString(QObject::tr("Virgin islands (British)"));
         case 0xA63:
         case 0xA6C:
         case 0xA6D:
@@ -938,7 +939,7 @@ QString DabTables::getCountryName(uint32_t SId)
         case 0xD24:
             return QString(QObject::tr("Uganda"));
         case 0xD25:
-            return QString(QObject::tr("Swaziland"));
+            return QString(QObject::tr("Eswatini"));
         case 0xD26:
             return QString(QObject::tr("Kenya"));
         case 0xD27:
@@ -950,13 +951,15 @@ QString DabTables::getCountryName(uint32_t SId)
         case 0xD2A:
             return QString(QObject::tr("Guinea-Bissau"));
         case 0xD2B:
-            return QString(QObject::tr("Zaire"));
+            return QString(QObject::tr("Dem. Republic of the Congo"));
         case 0xD2C:
             return QString(QObject::tr("Cote d'Ivoire"));
         case 0xD2D:
             return QString(QObject::tr("Zanzibar"));
         case 0xD2E:
             return QString(QObject::tr("Zambia"));
+        case 0xD2F:
+            return QString(QObject::tr("Eritrea"));
         case 0xD33:
             return QString(QObject::tr("Western Sahara"));
         case 0xD35:
@@ -969,6 +972,8 @@ QString DabTables::getCountryName(uint32_t SId)
             return QString(QObject::tr("Mauritius"));
         case 0xD3C:
             return QString(QObject::tr("Sudan"));
+        case 0xD4A:
+            return QString(QObject::tr("South Sudan"));
 
         case 0xE01:
             return QString(QObject::tr("Germany"));
@@ -1087,7 +1092,7 @@ QString DabTables::getCountryName(uint32_t SId)
         case 0xE42:
             return QString(QObject::tr("Estonia"));
         case 0xE43:
-            return QString(QObject::tr("Macedonia"));
+            return QString(QObject::tr("Republic of North Macedonia"));
         case 0xE46:
             return QString(QObject::tr("Ukraine"));
         case 0xE47:
@@ -1339,6 +1344,8 @@ QString DabTables::getCountryNameEnglish(uint32_t SId)
             return QString("Haiti");
         case 0xA4E:
             return QString("Venezuela");
+        case 0xA4F:
+            return QString("Virgin Islands (British)");
         case 0xA5B:
             return QString("Mexico");
         case 0xA5C:
@@ -1347,7 +1354,6 @@ QString DabTables::getCountryNameEnglish(uint32_t SId)
         case 0xA5E:
         case 0xA5F:
             return QString("Mexico");
-        // case 0xA5F: return QString("Virgin islands (British)");
         case 0xA63:
         case 0xA6C:
         case 0xA6D:
@@ -1424,7 +1430,7 @@ QString DabTables::getCountryNameEnglish(uint32_t SId)
         case 0xD24:
             return QString("Uganda");
         case 0xD25:
-            return QString("Swaziland");
+            return QString("Eswatini");
         case 0xD26:
             return QString("Kenya");
         case 0xD27:
@@ -1436,13 +1442,15 @@ QString DabTables::getCountryNameEnglish(uint32_t SId)
         case 0xD2A:
             return QString("Guinea-Bissau");
         case 0xD2B:
-            return QString("Zaire");
+            return QString("Dem. Republic of the Congo");
         case 0xD2C:
             return QString("Cote d'Ivoire");
         case 0xD2D:
             return QString("Zanzibar");
         case 0xD2E:
             return QString("Zambia");
+        case 0xD2F:
+            return QString("Eritrea");
         case 0xD33:
             return QString("Western Sahara");
         case 0xD35:
@@ -1455,6 +1463,8 @@ QString DabTables::getCountryNameEnglish(uint32_t SId)
             return QString("Mauritius");
         case 0xD3C:
             return QString("Sudan");
+        case 0xD4A:
+            return QString("South Sudan");
 
         case 0xE01:
             return QString("Germany");
@@ -1573,7 +1583,7 @@ QString DabTables::getCountryNameEnglish(uint32_t SId)
         case 0xE42:
             return QString("Estonia");
         case 0xE43:
-            return QString("Macedonia");
+            return QString("Republic of North Macedonia");
         case 0xE46:
             return QString("Ukraine");
         case 0xE47:
@@ -1825,6 +1835,8 @@ QString DabTables::getCountryCodeISO3166(uint32_t SId)
             return QString("ht");  // Haiti
         case 0xA4E:
             return QString("ve");  // Venezuela
+        case 0xA4F:
+            return QString("vg");  // Virgin Islands (British)
         case 0xA5B:
             return QString("mx");  // Mexico
         case 0xA5C:
@@ -1833,7 +1845,6 @@ QString DabTables::getCountryCodeISO3166(uint32_t SId)
         case 0xA5E:
         case 0xA5F:
             return QString("mx");  // Mexico
-        // case 0xA5F: return QString("vg"); // Virgin Islands (British) - if needed separately
         case 0xA63:
         case 0xA6C:
         case 0xA6D:
@@ -1929,6 +1940,8 @@ QString DabTables::getCountryCodeISO3166(uint32_t SId)
             return QString("tz");  // Zanzibar (part of Tanzania)
         case 0xD2E:
             return QString("zm");  // Zambia
+        case 0xD2F:
+            return QString("er");  // Eritrea
         case 0xD33:
             return QString("eh");  // Western Sahara
         case 0xD35:
@@ -1941,6 +1954,8 @@ QString DabTables::getCountryCodeISO3166(uint32_t SId)
             return QString("mu");  // Mauritius
         case 0xD3C:
             return QString("sd");  // Sudan
+        case 0xD4A:
+            return QString("ss");  // South Sudan
 
         case 0xE01:
             return QString("de");  // Germany
@@ -2185,7 +2200,7 @@ QString DabTables::getCountryCodeISO3166(uint32_t SId)
 
 QString DabTables::getAnnouncementName(DabAnnouncement announcement)
 {
-    // ETSI TS 101 756 V2.4.1 [Table 15]
+    // ETSI TS 101 756 V2.5.1 [Table 15]
     switch (announcement)
     {
         case DabAnnouncement::Alarm:
@@ -2219,7 +2234,7 @@ QString DabTables::getAnnouncementName(DabAnnouncement announcement)
 
 QString DabTables::getAnnouncementNameEnglish(DabAnnouncement announcement)
 {
-    // ETSI TS 101 756 V2.4.1 [Table 15]
+    // ETSI TS 101 756 V2.5.1 [Table 15]
     switch (announcement)
     {
         case DabAnnouncement::Alarm:
